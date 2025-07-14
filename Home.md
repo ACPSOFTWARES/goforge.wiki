@@ -6,6 +6,7 @@
 |---|---|
 | **Latest release** | Pre-Release v0.7.2-Beta |
 | **License** | MIT |
+| **Author** | Piyush Dugawa |
 | **Requires** | Go 1.20 or newer |
 
 ---
