@@ -4,7 +4,7 @@
 
 |   |   |
 |---|---|
-| **Latest release** | — |
+| **Latest release** | Pre-Release v0.7.2-Beta |
 | **License** | MIT |
 | **Requires** | Go 1.20 or newer |
 
