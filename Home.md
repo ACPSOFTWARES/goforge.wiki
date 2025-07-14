@@ -26,9 +26,6 @@
 ### Quick start
 
 ```bash
-# Install
-go install github.com/your-org/goforge@latest
-
 # Create a new project
 goforge new hello-world
 cd hello-world
