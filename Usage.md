@@ -17,5 +17,3 @@ Run `goforge <command> [args]`.
 | `-o <file>` | Output file name for the build. |
 | `--os <GOOS>` / `--arch <GOARCH>` | Target a specific platform. |
 | `--debug` | Disable optimizations and include symbols. |
-
-> See **[Cross-Compilation](Cross-Compilation.md)** for multi-platform recipes.
