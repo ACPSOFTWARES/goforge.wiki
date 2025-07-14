@@ -18,7 +18,7 @@
 * **Cross-platform** – compile for Linux, macOS, Windows, ARM, etc.  
 * **One-liner workflow** – `goforge build run` to iterate instantly.
 
-> **Tip**: Skip to **[Usage](Usage.md)** for the full CLI reference.
+> **Tip**: Skip to **[Usage](Usage)** for the full CLI reference.
 
 ---
 
